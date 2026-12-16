@@ -1,0 +1,12 @@
+{
+  "appId": "app.loop.social",
+  "appName": "Loop",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0B0B0D"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
