@@ -4,12 +4,9 @@ import {
   Bell,
   Clapperboard,
   Compass,
-  Film,
   Home,
-  MessageSquare,
   Moon,
   PlusSquare,
-  Radio,
   Settings,
   ShieldCheck,
   Sun,
@@ -55,9 +52,6 @@ const NAV_ITEMS: { id: NavTab; label: string; icon: typeof Home }[] = [
   { id: 'explore', label: 'Explore', icon: Compass },
   { id: 'create', label: 'Create', icon: PlusSquare },
   { id: 'shorts', label: 'Shorts', icon: Clapperboard },
-  { id: 'videos', label: 'Videos', icon: Film },
-  { id: 'live', label: 'Live', icon: Radio },
-  { id: 'messages', label: 'Messages', icon: MessageSquare },
   { id: 'profile', label: 'Profile', icon: User },
 ];
 
